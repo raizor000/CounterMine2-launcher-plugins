@@ -4,10 +4,19 @@
       "id": "TestPlugin",
       "name": "Тестовая заглушка",
       "description": "Просто проверка установки плагинов.",
-      "author": "raizor000",
-      "version": "1.0.2",
+      "author": "raizor",
+      "version": "1.0.0",
       "icon_url": "https://raw.githubusercontent.com/raizor000/CounterMine2-launcher-plugins/main/assets/bananvovan.png",
       "download_url": "https://github.com/raizor000/CounterMine2-launcher-plugins/raw/refs/heads/main/plugins/TestPlugin.zip"
+    },
+    {
+      "id": "AutumnCollection",
+      "name": "CounterMine Collection - Autumn",
+      "description": "Заменяет обои на осенние.",
+      "author": "raizor",
+      "version": "0.0.1",
+      "icon_url": "https://raw.githubusercontent.com/raizor000/CounterMine2-launcher-plugins/main/assets/collection-autumn.png",
+      "download_url": "https://github.com/raizor000/CounterMine2-launcher-plugins/raw/refs/heads/main/plugins/AutumnCollection.zip"
     }
   ]
 }
