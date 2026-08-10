@@ -1,0 +1,22 @@
+{
+  "plugins": [
+    {
+      "id": "AutumnCollectionBackgroundPlugin",
+      "name": "CounterMine Collection - Autumn",
+      "description": "Changes wallpapers to autumn-theme.",
+      "author": "johnebik",
+      "version": "0.0.1",
+      "icon_url": "https://raw.githubusercontent.com/raizor000/CounterMine2-launcher-plugins/main/assets/collection-autumn.png",
+      "download_url": "https://github.com/raizor000/CounterMine2-launcher-plugins/raw/refs/heads/main/plugins/AutumnCollection.zip"
+    },
+    {
+      "id": "DiscordRPCPlugin",
+      "name": "Discord RPC",
+      "description": "Adds a RPC integration with Discord.",
+      "author": "raizor",
+      "version": "1.0.0",
+      "icon_url": "https://raw.githubusercontent.com/raizor000/CounterMine2-launcher-plugins/main/assets/discord.png",
+      "download_url": "https://github.com/raizor000/CounterMine2-launcher-plugins/raw/refs/heads/main/plugins/DiscordRPC.zip"
+    }
+  ]
+}
